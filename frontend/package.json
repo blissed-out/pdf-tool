@@ -13,6 +13,7 @@
     "@tailwindcss/vite": "^4.1.18",
     "@uppy/core": "^5.2.0",
     "@uppy/drag-drop": "^5.1.0",
+    "@uppy/react": "^5.1.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "tailwindcss": "^4.1.18"

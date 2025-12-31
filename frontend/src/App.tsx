@@ -1,3 +1,5 @@
+import UploadFile from "./components/UploadFile"
+
 function App() {
 
   return (
@@ -5,6 +7,7 @@ function App() {
       <h1 className="text-gray-900 dark:text-gray-600 text-3xl font-bold mt-6 m-auto">
         Upload File
       </h1>
+      <UploadFile />
     </div>
   )
 }
