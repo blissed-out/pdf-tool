@@ -1,8 +1,12 @@
-import { useContext, useState } from "react"
-import { UppyContextProvider, UppyContext } from "@uppy/react"
+import Uppy from '@uppy/core';
+import DragDrop from '@uppy/drag-drop';
+import '@uppy/core/css/style.min.css';
+import '@uppy/drag-drop/css/style.min.css';
 
-// using uppy
 const UploadFile = () => {
+  const uppy = new Uppy();
+  uppy.use(DragDrop, { target: "#drag-drop" });
+
   return (
     <div>
     </div>
