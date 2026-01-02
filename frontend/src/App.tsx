@@ -1,15 +1,17 @@
-import UploadFile from "./components/UploadFile"
+import UploadFile from "./components/UploadFile";
 
 function App() {
 
   return (
-    <div className="bg-white dark:bg-black h-screen w-screen flex flex-col">
-      <h1 className="text-gray-900 dark:text-gray-600 text-3xl font-bold mt-6 m-auto">
-        Upload File
-      </h1>
+    <div className="h-screen w-screen bg-white dark:bg-black flex flex-col place items-center">
+      {/* <h1 */}
+      {/*   className="text-2xl font-bold tracking-tight text-neutral-800 dark:text-neutral-200 drop-shadow-sm mt-6" */}
+      {/* > */}
+      {/*   File Upload */}
+      {/* </h1> */}
       <UploadFile />
     </div>
-  )
+  );
 }
 
 export default App
