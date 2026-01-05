@@ -42,7 +42,10 @@ const UploadFile = () => {
       transition
     "
       >
-        <div className="flex flex-col items-center justify-center pt-5 pb-6 text-center">
+        <div className="flex flex-col items-center justify-center pt-5 pb-6 text-center" onDrag={(e) => e.preventDefault()} onDragOver={(e) => { e.preventDefault() }} onDrop={(e) => {
+          e.preventDefault();
+          uploadFile([...e.dataTransfer.files][0])
+        }}>
           <svg
             className="w-8 h-8 mb-4 text-neutral-600 dark:text-neutral-300"
             aria-hidden="true"
